@@ -38,7 +38,7 @@ jobs:
             -x '.git/*' '.env' '.venv/*' 'frontend/node_modules/*' 'frontend/dist/*' \
                '**/__pycache__/*' '*.pyc' '*.db' '*.log' 'playwright-report/*' 'test-results/*'
           sha256sum "AI-For-Google-Drive-${GITHUB_REF_NAME}.zip" > "AI-For-Google-Drive-${GITHUB_REF_NAME}.sha256"
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           files: |
             AI-For-Google-Drive-${{ github.ref_name }}.zip
