@@ -1,0 +1,219 @@
+{
+  "version": "0.4.1",
+  "requirements": [
+    {
+      "id": "ENG-PLATFORM-001",
+      "status": "implemented",
+      "tests": [
+        "frontend/tests/e2e/responsive.spec.ts"
+      ]
+    },
+    {
+      "id": "ENG-BROWSER-001",
+      "status": "implemented",
+      "tests": [
+        "frontend/playwright.config.ts"
+      ]
+    },
+    {
+      "id": "ENG-OS-001",
+      "status": "implemented",
+      "tests": [
+        ".github/workflows/ci.yml"
+      ]
+    },
+    {
+      "id": "ENG-DEBUG-001",
+      "status": "implemented",
+      "tests": [
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "ENG-CICD-001",
+      "status": "implemented",
+      "tests": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/codeql.yml"
+      ]
+    },
+    {
+      "id": "ENG-COVERAGE-001",
+      "status": "implemented",
+      "tests": [
+        "backend pytest-cov"
+      ]
+    },
+    {
+      "id": "ENG-TRACE-001",
+      "status": "implemented",
+      "tests": [
+        "scripts/verify_requirement_traceability.py"
+      ]
+    },
+    {
+      "id": "ENG-GIT-001",
+      "status": "implemented",
+      "tests": [
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "DRIVE-SEARCH-001",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_drive_search.py"
+      ]
+    },
+    {
+      "id": "DRIVE-SEARCH-002",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_drive_search.py"
+      ]
+    },
+    {
+      "id": "DRIVE-SEARCH-003",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_drive_search.py"
+      ]
+    },
+    {
+      "id": "DRIVE-FILTER-001",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_drive_search.py"
+      ]
+    },
+    {
+      "id": "DRIVE-EXPORT-001",
+      "status": "implemented",
+      "tests": [
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "DRIVE-PERF-001",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_drive_search.py"
+      ]
+    },
+    {
+      "id": "DRIVE-ERROR-001",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_governance.py"
+      ]
+    },
+    {
+      "id": "AI-CONTENT-001",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_content_intelligence.py",
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "ACTION-VERIFY-001",
+      "status": "planned",
+      "tests": [
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "DRIVE-SEARCH-004",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_drive_search.py",
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "DRIVE-SEARCH-005",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_drive_search.py"
+      ]
+    },
+    {
+      "id": "AI-METADATA-001",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_ai_drive_metadata.py"
+      ]
+    },
+    {
+      "id": "AI-METADATA-002",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_ai_drive_metadata.py"
+      ]
+    },
+    {
+      "id": "AI-BOUNDARY-001",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_ai_drive_metadata.py",
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "AI-LANG-001",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_multilingual_semantics.py",
+        "backend/tests/test_ai_drive_metadata.py"
+      ]
+    },
+    {
+      "id": "AI-SEMANTIC-001",
+      "status": "implemented",
+      "tests": [
+        "backend/tests/test_multilingual_semantics.py",
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "UX-SAAS-001",
+      "status": "implemented",
+      "tests": [
+        "frontend/tests/e2e/responsive.spec.ts",
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "UX-ACCESS-001",
+      "status": "implemented",
+      "tests": [
+        "frontend/tests/e2e/responsive.spec.ts",
+        "tests/test_release_integrity.py"
+      ]
+    },
+    {
+      "id": "AI-MULTISCRIPT-002",
+      "requirement": "Roman Hindi/Hinglish must find Devanagari titles through permission-scoped phonetic fallback",
+      "tests": [
+        "backend/tests/test_content_intelligence.py::test_ledger_semantic_search_finds_devanagari_from_roman_query"
+      ],
+      "status": "implemented"
+    },
+    {
+      "id": "AI-INDEX-003",
+      "requirement": "Supported spreadsheet content preserves sheet and row structure",
+      "tests": [
+        "backend/tests/test_content_intelligence.py::test_extract_xlsx_preserves_sheet_and_rows"
+      ],
+      "status": "implemented"
+    },
+    {
+      "id": "ANALYTICS-004",
+      "requirement": "Analytics must expose real subject/topic buckets rather than a placeholder",
+      "tests": [
+        "backend/tests/test_content_intelligence.py::test_smart_analytics_uses_metadata_classification"
+      ],
+      "status": "implemented"
+    }
+  ]
+}
